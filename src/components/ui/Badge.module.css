@@ -1,0 +1,37 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.amber {
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.neutral {
+  background-color: #f1f2f4;
+  color: #404040;
+}
+
+.green {
+  background-color: var(--success-bg);
+  border: 1px solid var(--success-border);
+  color: var(--success-text);
+}
+
+.red {
+  background-color: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.brand {
+  background-color: var(--brand-soft);
+  color: var(--brand-soft-text);
+}

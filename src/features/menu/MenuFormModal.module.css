@@ -1,0 +1,274 @@
+.dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dialogHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.dialogTitle {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  letter-spacing: -0.02em;
+}
+
+.dialogSubtitle {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.dialogActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.flexOne {
+  flex: 1;
+}
+
+.mobileScreen {
+  min-height: 100dvh;
+  background-color: var(--bg-canvas-mobile);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 132px;
+}
+
+.mobileHeader {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.backBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-lg);
+  border: none;
+  background-color: #f0f0ee;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mobileHeaderText {
+  flex: 1;
+  min-width: 0;
+}
+
+.mobileTitle {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.mobileSubtitle {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.mobileBody {
+  padding: 16px;
+}
+
+.mobileCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  padding: 18px;
+}
+
+.mobileFooter {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 12px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.input {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  background-color: var(--bg-surface);
+}
+
+.catGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.catBtn {
+  height: 38px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background-color: var(--bg-muted);
+  color: var(--ink-primary);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.catBtnActive {
+  background-color: var(--ink-dark-btn);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.priceInputWrap {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-default);
+  background-color: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceInputWrap:focus-within {
+  border-color: var(--brand-primary);
+  background-color: var(--bg-surface);
+}
+
+.pricePrefix {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.priceInput {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.priceInput:focus {
+  outline: none;
+}
+
+.pricePreview {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand-primary);
+}
+
+.helperText {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.statusCard {
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.statusCardGreen {
+  background-color: var(--success-bg);
+}
+
+.statusCardMuted {
+  background-color: var(--bg-muted);
+}
+
+.statusTitle {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.statusTitleGreen {
+  color: var(--success-text);
+}
+
+.statusTitleMuted {
+  color: var(--ink-primary);
+}
+
+.statusSub {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.errorBox {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background-color: var(--danger-bg);
+  border: 1px solid var(--danger-border);
+  color: var(--danger-text);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.infoAmber {
+  background-color: var(--warning-card-bg);
+  border: 1px solid #f2dbb8;
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--warning-text);
+}

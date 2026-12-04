@@ -1,0 +1,69 @@
+:root {
+  /* Backgrounds */
+  --bg-canvas: #f7f6f2;
+  --bg-canvas-mobile: #f9f9f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f9f9f8;
+  --bg-muted: #f0eeea;
+  --bg-muted-hover: #e7e4de;
+
+  /* Borders */
+  --border-default: #e5e2dc;
+  --border-subtle: #efece6;
+  --border-strong: #d6d3cd;
+
+  /* Typography colors */
+  --ink-primary: #1c1917;
+  --ink-secondary: #6b655e;
+  --ink-muted: #8c857d;
+
+  /* Brand & Action colors */
+  --brand-primary: #b83b1d;
+  --brand-primary-hover: #9a2e14;
+  --brand-soft: #fcebe6;
+  --brand-soft-border: #f5cfc5;
+  --brand-soft-text: #9a2e14;
+
+  --ink-dark-btn: #1c1c1e;
+  --ink-dark-btn-hover: #2c2c2e;
+
+  /* Status tokens */
+  --success-text: #1f6e43;
+  --success-bg: #e8f5ef;
+  --success-border: #b8e3c9;
+
+  --warning-text: #9a5b13;
+  --warning-bg: #fef3e6;
+  --warning-card-bg: #fdf7ee;
+  --warning-border: #e59524;
+
+  --danger-text: #a61b29;
+  --danger-bg: #fff0f1;
+  --danger-border: #f5c2c7;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-card-hover: 0 4px 12px rgba(28, 25, 23, 0.06);
+  --shadow-modal: 0 20px 44px rgba(20, 20, 23, 0.16);
+  --shadow-sticky: 0 -4px 16px rgba(28, 25, 23, 0.05);
+
+  /* Layout dimensions */
+  --header-height: 68px;
+  --bottom-nav-height: 70px;
+  --container-max: 1360px;
+
+  /* Transitions */
+  --ease-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-modal: 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}

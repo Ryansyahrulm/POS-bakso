@@ -1,0 +1,80 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  width: 44px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(90deg, #f0eeea 25%, #e7e4de 50%, #f0eeea 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+.titleBlock {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pill {
+  width: 78px;
+  height: 24px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f0eeea 25%, #e7e4de 50%, #f0eeea 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+.line {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f0eeea 25%, #e7e4de 50%, #f0eeea 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+.short {
+  width: 45%;
+}
+
+.xs {
+  width: 30%;
+  height: 10px;
+}
+
+.full {
+  width: 92%;
+}
+
+.mid {
+  width: 68%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

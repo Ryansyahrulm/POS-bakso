@@ -1,0 +1,68 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color var(--ease-fast), transform 80ms ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.minus {
+  background-color: var(--bg-muted);
+  color: var(--ink-primary);
+}
+
+.minus:hover:not(:disabled) {
+  background-color: var(--bg-muted-hover);
+}
+
+.minus:disabled {
+  opacity: 0.45;
+}
+
+.plusActive {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+.plusActive:hover:not(:disabled) {
+  background-color: var(--brand-primary-hover);
+}
+
+.plusIdle {
+  background-color: var(--ink-dark-btn);
+  color: #ffffff;
+}
+
+.plusIdle:hover:not(:disabled) {
+  background-color: var(--ink-dark-btn-hover);
+}
+
+.plusDisabled {
+  background-color: #e2dfd9;
+  color: var(--ink-secondary);
+}
+
+.count {
+  min-width: 28px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
